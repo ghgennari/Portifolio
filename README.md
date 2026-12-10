@@ -24,26 +24,6 @@ As representações dos projetos são conceituais. O conteúdo diferencia experi
 
 O CSS do Bootstrap faz parte da compilação. A página não depende de CDN para carregar estilos ou ícones.
 
-## Estrutura
-
-```text
-public/
-  documents/                 Currículo para download
-  favicon.svg                Identidade do navegador
-src/
-  app/
-    components/              Carrossel, representações visuais e ícones
-    data/portfolio.ts        Experiências, competências e projetos
-    app.html                 Seções do portfólio
-    app.scss                 Estilos da página
-    app.ts                   Navegação, diálogos e contato
-    app.spec.ts              Testes dos componentes
-  index.html                 Documento inicial com tema escuro
-  styles.scss                Estilos globais
-```
-
-Para atualizar textos dos projetos ou experiências, edite `src/app/data/portfolio.ts`. Os textos de apresentação e formação estão em `src/app/app.html`. O currículo público está em `public/documents/`.
-
 ## Acessibilidade
 
 O carrossel aceita teclado e gestos, possui indicadores e mantém slides inativos fora da navegação. Os diálogos podem ser fechados com Escape e devolvem o foco ao controle de origem. A interface respeita a preferência por movimento reduzido, inclui um atalho para o conteúdo e possui estilos de foco visíveis.
