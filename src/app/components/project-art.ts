@@ -9,8 +9,8 @@ import { Icon } from './icon';
    <div class="art-toolbar"><span><app-icon name="network"/> homelab / visão geral</span><span class="art-label">DIAGRAMA CONCEITUAL</span></div>
    <div class="lab-host"><span class="host-icon"><app-icon name="server"/></span><div><strong>Ubuntu Server</strong><small>laboratório pessoal</small></div><span class="host-docker">Docker</span></div>
    <div class="connector"></div>
-   <div class="lab-services"><div><app-icon name="globe"/><strong>Rede</strong><span>DNS & VPN</span></div><div><app-icon name="layers"/><strong>Serviços</strong><span>CasaOS</span></div><div><app-icon name="database"/><strong>Dados</strong><span>PostgreSQL</span></div></div>
-   <div class="lab-storage"><app-icon name="shield"/> Armazenamento em rede <span>Linux / containers</span></div>
+   <div class="lab-services"><div><app-icon name="layers"/><strong>Containers</strong><span>Docker</span></div><div><app-icon name="layers"/><strong>Serviços</strong><span>CasaOS</span></div><div><app-icon name="database"/><strong>Dados</strong><span>PostgreSQL</span></div></div>
+   <div class="lab-storage"><app-icon name="shield"/> Armazenamento pessoal <span>Linux / containers</span></div>
  </div>
  }
  @case ('powershell') {

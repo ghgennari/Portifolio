@@ -25,7 +25,7 @@ import { ProjectArt } from './project-art';
 })
 export class ProjectCarousel {
  readonly projects = PROJECTS;
- readonly tabs = [{id:'infra' as Category,label:'Infraestrutura'},{id:'automation' as Category,label:'Automação'},{id:'development' as Category,label:'Desenvolvimento'}];
+ readonly tabs = [{id:'personal' as Category,label:'Laboratório pessoal'},{id:'automation' as Category,label:'Automação'},{id:'development' as Category,label:'Desenvolvimento'}];
  readonly index=signal(0);
  readonly current=computed(()=>this.projects[this.index()]);
  readonly category=computed(()=>this.current().category);
