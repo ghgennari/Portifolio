@@ -1,0 +1,22 @@
+# Dependências e arquivos gerados
+/node_modules/
+/dist/
+/.angular/
+/out-tsc/
+/coverage/
+
+# Arquivos locais de recuperação e versões anteriores
+/recuperacao/
+/versao-anterior/
+/Curriculo - Gustavo Henrique Gennari.docx
+
+# Configurações locais e credenciais
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
