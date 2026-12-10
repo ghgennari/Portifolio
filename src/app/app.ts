@@ -7,7 +7,6 @@ export class App {
  readonly experience=EXPERIENCE;
  readonly skills=SKILL_GROUPS;
  readonly menuOpen=signal(false);
- readonly dark=signal(false);
  readonly activeSection=signal('inicio');
  readonly selectedProject=signal<Project|null>(null);
  readonly copyMessage=signal('');
@@ -18,7 +17,6 @@ export class App {
  private previousFocus:HTMLElement|null=null;
  constructor(){
   afterNextRender(()=>{
-   try{this.setTheme(localStorage.getItem('gg-portfolio-theme')==='dark');}catch{/* Tema funciona sem armazenamento. */}
    if('IntersectionObserver' in window){
     const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)this.activeSection.set(entry.target.id);});},{rootMargin:'-15% 0px -55% 0px',threshold:0});
     document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));
@@ -29,8 +27,6 @@ export class App {
  }
  closeMenu():void{this.menuOpen.set(false);}
  @HostListener('document:keydown.escape') onEscape():void{this.closeMenu();}
- toggleTheme():void{this.setTheme(!this.dark());try{localStorage.setItem('gg-portfolio-theme',this.dark()?'dark':'light');}catch{/* Opcional. */}}
- private setTheme(dark:boolean):void{this.dark.set(dark);document.documentElement.dataset['theme']=dark?'dark':'light';document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#151c18':'#f5f6f2');}
  openProject(project:Project):void{
   this.previousFocus=document.activeElement instanceof HTMLElement?document.activeElement:null;
   this.selectedProject.set(project);
